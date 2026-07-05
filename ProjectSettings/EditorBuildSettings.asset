@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Game1.unity
+    guid: 6053b004bd252e3458c8b4e805d5a6d1
+  - enabled: 1
+    path: Assets/Scenes/Game2.unity
+    guid: 09ade29b287247c45bb7fe1e4b83a949
+  - enabled: 1
+    path: Assets/Scenes/Game3.unity
+    guid: a7335c70cf7cc1943b0678badbaa3a42
+  - enabled: 1
+    path: Assets/Scenes/Game4.unity
+    guid: 840de5797e7883048bcd4cb3c2d014c5
+  - enabled: 1
+    path: Assets/Scenes/Game5.unity
+    guid: 21afc955ca2397746a5c8d8b5fa9635c
+  - enabled: 1
+    path: Assets/Scenes/Game6.unity
+    guid: 23977338fd9b703498d8a44d7138def1
+  - enabled: 1
+    path: Assets/Scenes/Game7.unity
+    guid: 5f6e8f1bfbb8e1241b068291afa1f2fe
+  - enabled: 1
+    path: Assets/Scenes/Game8.unity
+    guid: d3198f88a5d1dc24f841eed78115c574
+  - enabled: 1
+    path: Assets/Scenes/Game9.unity
+    guid: c1def0efa37770d45bf28de151a6ae3a
+  - enabled: 1
+    path: Assets/Scenes/Game10.unity
+    guid: 9f884324b070d1f468ecd40e872e1207
+  - enabled: 1
+    path: Assets/Scenes/EndScene.unity
+    guid: 97c2ef2ce96b8064ea3d35d9e5f2ffb9
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game1.unity
+    guid: 7b7a00f7ea9a1574dbaf5bdc9f0f156e
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game2.unity
+    guid: b909da2eb9562fe45a8c7eccc3b7016b
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game3.unity
+    guid: 6545a867d5dfe3a4da7cdd733ae94463
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game4.unity
+    guid: 900bbeec31b764e4e95c1b3b440df48e
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game5.unity
+    guid: 843ea70ea64592c478971f13970edf25
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game6.unity
+    guid: 8148161cc2d81de41a83e08c82964467
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game7.unity
+    guid: d444b47c506cc7847846f2e856c1f187
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game8.unity
+    guid: 6a2b090f9eebc5a4090a06277fc3d310
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game9.unity
+    guid: 986e6e65aed20894b89b01fea5cf1bb0
+  - enabled: 1
+    path: Assets/Scenes/IPS_Game10.unity
+    guid: 27979e341482647469f9a3e7ee079bc9
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
