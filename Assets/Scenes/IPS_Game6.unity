@@ -3720,8 +3720,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 719, y: 2.005005}
-  m_SizeDelta: {x: 443.82996, y: 211.581}
+  m_AnchoredPosition: {x: 719, y: 3.4855}
+  m_SizeDelta: {x: 443.83, y: 214.5421}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1259470169
 Animator:
@@ -4239,8 +4239,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.04}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.489, y: -2.605}
-  m_SizeDelta: {x: 381.535, y: 177.414}
+  m_AnchoredPosition: {x: -3.7745, y: -2.6066}
+  m_SizeDelta: {x: 422.7359, y: 177.414}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1458596905
 MonoBehaviour:
@@ -4262,7 +4262,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Pasangkan tingkatan kebutuhan manusia pada bagian piramida yang sesuai!
+  m_text: Pasangkan tingkatan kebutuhan manusia pada bagian yang sesuai!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 00d02f731f176a4478e35d935ba0aa10, type: 2}
   m_sharedMaterial: {fileID: -4682530300075625341, guid: 00d02f731f176a4478e35d935ba0aa10, type: 2}

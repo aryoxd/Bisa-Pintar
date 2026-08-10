@@ -86,7 +86,7 @@ public class EndSceneUI : MonoBehaviour
         {
             int benar = ScoreManager.Instance.totalCorrect;
             int total = ScoreManager.Instance.totalQuestions;
-            correctText.text = $"Anda menjawab benar sebanyak {benar} dari {total} jawaban";
+            correctText.text = $"Anda menjawab benar sebanyak {benar} dari {total} pertanyaan";
 
             // Atur skala awal ke 0
             correctText.transform.localScale = Vector3.zero;
